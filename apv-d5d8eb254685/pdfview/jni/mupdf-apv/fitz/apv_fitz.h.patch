@@ -1,0 +1,15 @@
+--- fitz.h	2014-03-05 23:55:39.000000000 +0100
++++ apv_fitz.h	2014-03-05 23:54:44.000000000 +0100
+@@ -23,12 +23,6 @@
+ 
+ #include "memento.h"
+ 
+-#ifdef __APPLE__
+-#define HAVE_SIGSETJMP
+-#elif defined(__unix)
+-#define HAVE_SIGSETJMP
+-#endif
+-
+ #ifdef __ANDROID__
+ #include <android/log.h>
+ #define LOG_TAG "libmupdf"

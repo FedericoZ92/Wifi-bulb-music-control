@@ -1,0 +1,23 @@
+discoteque: java.io.ioexception : unable to initialize  Audiorecord instance for  sr:8000, ch:2, bufsize 832
+
+if(tempo < 70 || tempo == 70){
+	  				tempo = tempo*2;
+	  				}
+	  			if(tempo > 70 && tempo < 90){
+	  					int min = 50;
+		  				int max = 60;
+		  				int randVal =  min + (int) (Math.random() * ((1 + max) - min)); 	
+		  				tempo = tempo + randVal;
+	  				}
+	  			if(tempo == 90 || (tempo > 90 && tempo < 110)){
+  					int min = 10;
+	  				int max = 20;
+	  				int randVal =  min + (int) (Math.random() * ((1 + max) - min)); 	
+	  				tempo = tempo + randVal;
+  				}
+	  			if(tempo > 155 || tempo == 155){
+	  				int min = 10;
+	  				int max = 20;
+	  				int randVal =  min + (int) (Math.random() * ((1 + max) - min)); 	
+	  				tempo = tempo - randVal;	  				
+	  			}
